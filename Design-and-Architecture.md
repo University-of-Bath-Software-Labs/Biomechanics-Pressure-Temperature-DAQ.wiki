@@ -35,6 +35,9 @@ Compared with a simpler procedural single-loop design, the chosen approach provi
 - lower risk of the UI freezing because of file operations
 - a more maintainable structure for future updates
 
+## Wireframe
+<img alt="Wireframe image" src="https://github.com/user-attachments/assets/17e6f6d4-35e9-4bf5-a0b7-137a7b0480cd" />
+
 ## High-Level Architecture
 
 ```mermaid
@@ -51,7 +54,3 @@ flowchart LR
     G --> I[Build Log Record]
     I --> J[Logging Loop / CSV Write]
     H --> K[Run Summary / Mean Calculation]
-
-## Wireframe
-<img alt="image" src="https://github.com/user-attachments/assets/36212c81-dbc8-4644-8b5b-113660c0f1e4" />
-
