@@ -25,7 +25,7 @@ The deliverable is a dedicated LabVIEW application that supports:
 
 ### In Scope
 - Connect to an Arduino over serial and receive measurement data
-- Acquire and display **1 pressure channel** and **3 temperature channels**
+- Acquire and display **1 pressure channel** and **2 temperature channels**
 - Show live numeric values during acquisition
 - Show live trend graphs during acquisition
 - Allow the user to start and stop recording from the UI
