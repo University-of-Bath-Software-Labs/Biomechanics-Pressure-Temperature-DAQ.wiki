@@ -118,6 +118,26 @@ The pressure value does not require additional conversion in LabVIEW and will be
 - The system will only handle sensor data and not personal data
 - The hardware setup will be available for integration and testing
 
+
+## Constraints, Risks, and Compliance
+
+### Constraints
+- The software depends on the Arduino providing data in the agreed serial format.
+- The software depends on access to the target lab machine and the required LabVIEW runtime support.
+- The project depends on the hardware being available for integration and testing.
+
+### Key Risks
+- Changes to the serial message structure may require parser updates.
+- Long acquisition runs may expose reliability or shutdown issues.
+- Malformed serial data may cause incorrect parsing if validation is not handled correctly.
+- Deployment may fail if the target machine is missing required runtime components.
+
+### Compliance and Good Practice
+- The application will not capture or store personal or sensitive data.
+- Logged files will contain experimental sensor data only.
+- Project files and code will be stored and version controlled using the agreed team workflow.
+- The final application will be deployed in a controlled way using a built executable / installer rather than ad hoc file copying.
+
 ## Project Plan
 The work will be completed in short stages rather than as one fixed waterfall-style pass through the lifecycle.
 
