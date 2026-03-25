@@ -1,4 +1,3 @@
-
 # Project Definition and Requirements
 
 ## Overview
@@ -6,7 +5,7 @@ This project is to develop a LabVIEW desktop application for a biomechanics test
 
 The final software will capture:
 - 1 pressure channel
-- 2 temperature channels
+- 3 temperature channels
 
 The software will:
 - convert the temperature readings into °C
@@ -25,7 +24,7 @@ The deliverable is a dedicated LabVIEW application that supports:
 
 ### In Scope
 - Connect to an Arduino over serial and receive measurement data
-- Acquire and display **1 pressure channel** and **2 temperature channels**
+- Acquire and display **1 pressure channel** and **3 temperature channels**
 - Show live numeric values during acquisition
 - Show live trend graphs during acquisition
 - Allow the user to start and stop recording from the UI
@@ -49,7 +48,7 @@ The project will be considered successful if:
 - The application can connect to the correct serial port and begin receiving valid data
 - Live pressure and temperature values are shown clearly during a run
 - Live trend graphs update correctly while acquisition is running
-- The software correctly handles **1 pressure** and **2 temperature** channels
+- The software correctly handles **1 pressure** and **3 temperature** channels
 - Data is saved to a timestamped CSV file with sensible headings and readable structure
 - Temperature readings are converted and shown in °C
 - Mean values are calculated for each channel over the run
@@ -71,7 +70,7 @@ The serial data format and the split of responsibilities between Arduino and Lab
 The Arduino will:
 - acquire the sensor readings
 - output **1 pressure value**
-- output **2 raw 10-bit temperature readings**
+- output **3 raw 10-bit temperature readings**
 - send the values to the PC over the agreed serial interface
 
 ### LabVIEW Responsibilities
@@ -138,4 +137,8 @@ The work will be completed in short stages rather than as one fixed waterfall-st
    Build the executable / installer, test it on the target environment, and produce brief user guidance.
 
 ## Methodology Rationale
-An iterative / agile approach makes more sense for this project than a strict waterfall approach as changes are anticipated
+An iterative / agile approach makes more sense for this project than a strict waterfall approach.
+
+The initial request changed during early clarification, with the temperature channel requirement increasing from 2 to 3. That showed the detail was still developing, so it made more sense to work in short cycles where the design and implementation could be adjusted without causing unnecessary rework.
+
+A fully rigid waterfall approach would have been less suitable because it assumes the requirements are stable up front. In this case, the project was small enough to stay controlled, but flexible enough to benefit from iteration. That fits well with the planned modular LabVIEW design and with the need to refine data handling, UI layout, and fault handling as the project developed.
