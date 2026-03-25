@@ -155,6 +155,7 @@ Testing will be carried out using:
 - The CSV file is complete and not truncated.
 - No obvious resource or cleanup issue is left behind.
 
+
 ## Recording Results
 Each test should record:
 - test ID
@@ -163,3 +164,13 @@ Each test should record:
 - pass / fail
 - brief evidence
 - defect reference if an issue is found
+
+## Defect Handling
+If a test fails:
+1. Record the failure clearly.
+2. Reproduce the issue if possible.
+3. Identify the root cause.
+4. Correct the software.
+5. Re-run the failed test and any affected related tests.
+
+This supports a structured approach to debugging and demonstrates how testing results are used to make a permanent correction where needed.
