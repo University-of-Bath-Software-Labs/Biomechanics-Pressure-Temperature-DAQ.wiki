@@ -154,3 +154,12 @@ Testing will be carried out using:
 - The software shuts down cleanly.
 - The CSV file is complete and not truncated.
 - No obvious resource or cleanup issue is left behind.
+
+## Recording Results
+Each test should record:
+- test ID
+- date
+- tester
+- pass / fail
+- brief evidence
+- defect reference if an issue is found
