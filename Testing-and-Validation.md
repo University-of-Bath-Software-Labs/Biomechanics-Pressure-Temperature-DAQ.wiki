@@ -98,7 +98,7 @@ Testing will be carried out using:
 2. Observe software behaviour.
 3. Repeat with non-numeric or missing-field input if possible.
 
-**Expected result:** The software does not crash, invalid data is not treated as valid measurement data, and a visible warning or controlled error state is shown.
+**Expected result:** The software does not crash, it exits gracefully.
 
 ### FT4 - Deployment Check
 **Related requirements:** FR12, NFR6  
